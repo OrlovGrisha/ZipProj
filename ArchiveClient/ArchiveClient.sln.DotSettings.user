@@ -1,0 +1,9 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=e5f334f8_002D35f8_002D4e5f_002D8953_002D7534804d720e/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="ArchiveServiceTests" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;xUnit::913D5FC1-EE4F-4970-8202-B6F3CCF9F6DB::net8.0::ArchiveClient.Tests.ArchiveServiceTests&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::913D5FC1-EE4F-4970-8202-B6F3CCF9F6DB::net8.0::ArchiveClient.Tests.CreateArchiveCommandTests.CreateArchiveCommand_ShouldHandleServiceErrors&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::913D5FC1-EE4F-4970-8202-B6F3CCF9F6DB::net8.0::ArchiveClient.Tests.CreateArchiveCommandTests&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::913D5FC1-EE4F-4970-8202-B6F3CCF9F6DB::net8.0::ArchiveClient.Tests.ListCommandTests&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

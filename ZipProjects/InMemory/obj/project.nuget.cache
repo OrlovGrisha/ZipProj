@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "QSHyHHE2DkA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Grigoriy.DESKTOP-N3RCPAE\\RiderProjects\\ZipProjects\\InMemory\\InMemory.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Grigoriy.DESKTOP-N3RCPAE\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\Grigoriy.DESKTOP-N3RCPAE\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.9\\microsoft.extensions.logging.abstractions.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

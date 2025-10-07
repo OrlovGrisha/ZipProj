@@ -1,0 +1,17 @@
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\bin\Debug\net9.0\ArchiveProcessing.deps.json
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\bin\Debug\net9.0\ArchiveProcessing.dll
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\bin\Debug\net9.0\ArchiveProcessing.pdb
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\bin\Debug\net9.0\Application.dll
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\bin\Debug\net9.0\Domain.dll
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\bin\Debug\net9.0\Application.pdb
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\bin\Debug\net9.0\Domain.pdb
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\ArchiveProcessing.csproj.AssemblyReference.cache
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\ArchiveProcessing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\ArchiveProcessing.AssemblyInfoInputs.cache
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\ArchiveProcessing.AssemblyInfo.cs
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\ArchiveProcessing.csproj.CoreCompileInputs.cache
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\ArchiveP.5083F21D.Up2Date
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\ArchiveProcessing.dll
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\refint\ArchiveProcessing.dll
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\ArchiveProcessing.pdb
+C:\Users\Grigoriy.DESKTOP-N3RCPAE\RiderProjects\ZipProjects\ArchiveProcessing\obj\Debug\net9.0\ref\ArchiveProcessing.dll
